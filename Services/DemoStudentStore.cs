@@ -11,7 +11,8 @@ public class DemoStudentStore : IStudentStore
     private readonly List<Student> _students = new()
     {
         new Student { Id = 1, Name = "Ana Cruz",
-            Email = "ana@example.com" }
+            Email = "ana@example.com",
+            CourseNameFull = "Bachelor of Science in Computer Science" }
     };
 
     public IReadOnlyList<Student> GetAll()
@@ -46,7 +47,8 @@ public class DemoStudentStore : IStudentStore
         {
             Id = student.Id,
             Name = student.Name,
-            Email = student.Email
+            Email = student.Email,
+            CourseNameFull = student.CourseNameFull
         };
 
 }

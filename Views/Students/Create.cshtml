@@ -6,15 +6,21 @@
     <div asp-validation-summary="All"></div>
 
     <div>
-        <label asp-for="Name"></label>
-        <input asp-for="Name" />
+        <label asp-for="Name">Name: </label>
+        <input asp-for="Name" class="form-control"/>
         <span asp-validation-for="Name"></span>
     </div>
 
     <div>
-        <label asp-for="Email"></label>
-        <input asp-for="Email" />
+        <label asp-for="Email">Email: </label>
+        <input asp-for="Email" class="form-control"/>
         <span asp-validation-for="Email"></span>
+    </div>
+
+    <div>
+        <label asp-for="CourseNameFull">Full Course Name: </label>
+        <input asp-for="CourseNameFull" class="form-control"/>
+        <span asp-validation-for="CourseNameFull"></span>
     </div>
 
     <button type="submit">Save</button>
