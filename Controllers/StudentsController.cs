@@ -38,6 +38,7 @@ public class StudentsController : Controller
 
         _store.Add(new Student {
             Name = input.Name, Email = input.Email, CourseNameFull = input.CourseNameFull
+            Name = input.Name, Email = input.Email, CourseNameShort = input.CourseNameShort
         });
         return RedirectToAction(nameof(Index));
     }

@@ -13,6 +13,7 @@ public class DemoStudentStore : IStudentStore
         new Student { Id = 1, Name = "Ana Cruz",
             Email = "ana@example.com",
             CourseNameFull = "Bachelor of Science in Computer Science" }
+            CourseNameShort = "BSCS" }
     };
 
     public IReadOnlyList<Student> GetAll()
@@ -49,6 +50,7 @@ public class DemoStudentStore : IStudentStore
             Name = student.Name,
             Email = student.Email,
             CourseNameFull = student.CourseNameFull
+            CourseNameShort = student.CourseNameShort
         };
 
 }

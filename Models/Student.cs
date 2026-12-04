@@ -7,3 +7,6 @@ public class Student
     public string Email { get; set; } = "";
     public string CourseNameFull { get; set; } = "";
 }
+    public string CourseNameShort { get; set; } = "";
+}
+

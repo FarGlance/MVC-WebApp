@@ -13,3 +13,5 @@ public class StudentCreateVm
     [Required, StringLength(80)]
     public string CourseNameFull { get; set; } = "";
 }
+    public string CourseNameShort { get; set; } = "";
+}
