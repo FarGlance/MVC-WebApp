@@ -11,5 +11,7 @@ public class StudentCreateVm
     public string Email { get; set; } = "";
 
     [Required, StringLength(80)]
+    public string CourseNameFull { get; set; } = "";
+}
     public string CourseNameShort { get; set; } = "";
 }

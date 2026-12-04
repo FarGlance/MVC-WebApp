@@ -18,6 +18,13 @@
     </div>
 
     <div>
+        <label asp-for="CourseNameFull">Full Course Name: </label>
+        <input asp-for="CourseNameFull" class="form-control"/>
+        <span asp-validation-for="CourseNameFull"></span>
+    </div>
+
+    <button type="submit">Save</button>
+</form>
         <label asp-for="CourseNameShort">Shortened Course Name: </label>
         <input asp-for="CourseNameShort" class="form-control"/>
         <span asp-validation-for="CourseNameShort"></span>
